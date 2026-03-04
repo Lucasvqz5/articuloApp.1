@@ -1,0 +1,16 @@
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\presentacion.exe.config
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\presentacion.exe
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\presentacion.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.csproj.AssemblyReference.cache
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.frmMainArticulos.resources
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.Properties.Resources.resources
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.csproj.GenerateResource.cache
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.exe
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presentacion.exe.config
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\dominio.dll
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\negocio.dll
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\dominio.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\bin\Debug\negocio.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\presentacion\obj\Debug\presenta.D2D8CCE5.Up2Date

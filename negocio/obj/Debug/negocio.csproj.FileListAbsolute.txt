@@ -1,0 +1,9 @@
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\bin\Debug\negocio.dll
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\bin\Debug\negocio.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\bin\Debug\dominio.dll
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\bin\Debug\dominio.pdb
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\obj\Debug\negocio.csproj.Up2Date
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\obj\Debug\negocio.dll
+C:\Users\Lucas\Desktop\WORKPLACE\c#\nivel 2\TPFinalNivel2_Vazquez\negocio\obj\Debug\negocio.pdb
